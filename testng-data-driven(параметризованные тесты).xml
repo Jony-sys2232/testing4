@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Data Driven Calorie Calculator Tests Suite">
+    <test name="Data Driven Tests">
+        <groups>
+            <run>
+                <include name="data-driven"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.example.calorie.CalorieCalculatorTest"/>
+        </classes>
+    </test>
+</suite>
